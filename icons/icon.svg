@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152f"/>
+      <stop offset="1" stop-color="#31185f"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59f0ff"/>
+      <stop offset="1" stop-color="#a77bff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151d3c"/>
+      <stop offset="1" stop-color="#101126"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#6847d9" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#6847d9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#background)"/>
+  <rect width="128" height="128" rx="28" fill="url(#glow)"/>
+  <rect x="17" y="23" width="94" height="68" rx="13" fill="url(#screen)" stroke="url(#frame)" stroke-width="5"/>
+  <path d="M53 41.5c0-2.2 2.4-3.5 4.3-2.3l24 15.1a2.8 2.8 0 0 1 0 4.8l-24 15.1c-1.9 1.2-4.3-.1-4.3-2.3z" fill="#ecfbff"/>
+  <path d="M87 71V62h6v9zm10 0V55h6v16z" fill="url(#frame)"/>
+  <path d="m51 96-5 9m31-9 5 9M42 106h44" fill="none" stroke="url(#frame)" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="103" cy="27" r="5" fill="#8effef"/>
+</svg>

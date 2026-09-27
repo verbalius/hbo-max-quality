@@ -1,3 +1,10 @@
+# Generated browser extension bundles
+/*.zip
+/*.xpi
+
+# macOS Finder metadata
+.DS_Store
+
 # Logs
 logs
 *.log
